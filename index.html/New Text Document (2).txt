@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+	<title></title>
+	<meta content="summary_large_image" name="twitter:card" />
+	<meta content="website" property="og:type" />
+	<meta content="" property="og:description" />
+	<meta content="" property="og:url" />
+	<meta content="https://pro-bee-beepro-thumbnail.getbee.io/messages/1516545/1503615/2566285/14041250_large.jpg" property="og:image" />
+	<meta content="" property="og:title" />
+	<meta content="" name="description" />
+	<meta charset="utf-8" />
+	<meta content="width=device-width" name="viewport" />
+	<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@100;200;300;400;500;600;700;800;900" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css2?family=Droid+Serif:wght@100;200;300;400;500;600;700;800;900" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400;500;600;700;800;900" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@100;200;300;400;500;600;700;800;900" rel="stylesheet" type="text/css" />
+	<style>
+		.bee-row,
+		.bee-row-content {
+			position: relative
+		}
+
+		.bee-button-content {
+			text-align: center
+		}
+
+		.bee-menu .bee-hamburger-controls span,
+		.bee-row-1,
+		.bee-row-2 {
+			background-repeat: no-repeat
+		}
+
+		body {
+			background-color: #abcdcf;
+			color: #000000;
+			font-family: Cabin, Arial, Helvetica Neue, Helvetica, sans-serif
+		}
+
+		.bee-row-2 .bee-col-1 .bee-block-1 li a,
+		a {
+			color: #343434
+		}
+
+		* {
+			box-sizing: border-box
+		}
+
+		body,
+		h1,
+		p {
+			margin: 0
+		}
+
+		.bee-menu .bee-hamburger-trigger {
+			display: none
+		}
+
+		.bee-row-content {
+			max-width: 1440px;
+			margin: 0 auto;
+			display: flex
+		}
+
+		.bee-row-content .bee-col-w4 {
+			flex-basis: 33.3333333333%
+		}
+
+		.bee-row-content .bee-col-w6 {
+			flex-basis: 50%
+		}
+
+		.bee-row-content .bee-col-w12 {
+			flex-basis: 100%
+		}
+
+		.bee-button a,
+		.bee-icon .bee-icon-label-right a,
+		.bee-menu ul li a {
+			text-decoration: none
+		}
+
+		.bee-divider,
+		.bee-image {
+			overflow: auto
+		}
+
+		.bee-divider .center,
+		.bee-image .bee-center {
+			margin: 0 auto
+		}
+
+		.bee-row-2 .bee-col-2 .bee-block-1 {
+			width: 100%
+		}
+
+		.bee-icon {
+			display: inline-block;
+			vertical-align: middle
+		}
+
+		.bee-icon .bee-content {
+			display: flex;
+			align-items: center
+		}
+
+		.bee-image img {
+			display: block;
+			width: 100%
+		}
+
+		.bee-menu .bee-hamburger-controls {
+			cursor: pointer;
+			display: inline-block;
+			position: relative
+		}
+
+		.bee-menu .bee-hamburger-controls span {
+			display: block;
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			background-size: 100%;
+			transition: .12s ease-in-out
+		}
+
+		.bee-menu ul {
+			list-style-type: none;
+			margin: 0;
+			padding: 0
+		}
+
+		.bee-menu ul.bee-horizontal li {
+			display: inline-block
+		}
+
+		.bee-paragraph {
+			overflow-wrap: anywhere
+		}
+
+		.bee-row-1 {
+			background-color: #c5e7e9
+		}
+
+		.bee-row-2,
+		.bee-row-3 {
+			background-color: #fff9f1
+		}
+
+		.bee-row-1 .bee-row-content,
+		.bee-row-2 .bee-row-content {
+			background-repeat: no-repeat;
+			border-radius: 0;
+			color: #000000
+		}
+
+		.bee-row-2 .bee-col-1,
+		.bee-row-2 .bee-col-2,
+		.bee-row-2 .bee-col-3,
+		.bee-row-3 .bee-col-1 {
+			padding-bottom: 5px;
+			padding-top: 5px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center
+		}
+
+		.bee-row-2 .bee-col-1 .bee-block-1 {
+			color: #343434;
+			font-family: inherit;
+			font-size: 16px;
+			font-weight: 400;
+			padding: 10px 60px;
+			text-align: left
+		}
+
+		.bee-row-2 .bee-col-3 .bee-block-1 .bee-icon-label a,
+		.bee-row-3 .bee-row-content,
+		.bee-row-4 .bee-row-content {
+			color: #000000
+		}
+
+		.bee-row-2 .bee-col-3 .bee-block-1 {
+			color: #000000;
+			font-family: inherit;
+			font-size: 14px;
+			font-weight: 400;
+			text-align: right
+		}
+
+		.bee-row-3 {
+			background-image: url('https://d1oco4z2z1fhwp.cloudfront.net/templates/default/9721/SummerBeauty_HeroBG_LP.png');
+			background-position: top center;
+			background-repeat: no-repeat;
+			background-size: auto
+		}
+
+		.bee-row-4,
+		.bee-row-4 .bee-row-content {
+			background-color: #ffffff;
+			background-repeat: no-repeat
+		}
+
+		.bee-row-3 .bee-row-content {
+			background-repeat: no-repeat;
+			background-size: auto;
+			border-radius: 0;
+			padding: 60px
+		}
+
+		.bee-row-3 .bee-col-1 .bee-block-1 {
+			padding: 15px;
+			width: 100%
+		}
+
+		.bee-row-3 .bee-col-2 {
+			padding-bottom: 5px;
+			padding-left: 45px;
+			padding-top: 5px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-1 {
+			padding-left: 10px;
+			padding-right: 10px;
+			padding-top: 10px;
+			text-align: center;
+			width: 100%
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-2,
+		.bee-row-3 .bee-col-2 .bee-block-4 {
+			padding: 10px
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-3 {
+			padding: 10px;
+			text-align: left
+		}
+
+		.bee-row-4 .bee-col-1,
+		.bee-row-4 .bee-col-1 .bee-block-1 {
+			padding-bottom: 5px;
+			padding-top: 5px
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-5 {
+			color: #9b19db;
+			font-family: inherit;
+			font-size: 14px;
+			font-weight: 400;
+			text-align: center
+		}
+
+		.bee-row-4 .bee-col-1 .bee-block-1 {
+			color: #1e0e4b;
+			font-family: Inter, sans-serif;
+			font-size: 15px;
+			text-align: center
+		}
+
+		.bee-row-2 .bee-col-3 .bee-block-1 .bee-icon-image,
+		.bee-row-3 .bee-col-2 .bee-block-5 .bee-icon-image {
+			padding: 5px
+		}
+
+		.bee-row-2 .bee-col-3 .bee-block-1 .bee-icon:not(.bee-icon-first) .bee-content,
+		.bee-row-3 .bee-col-2 .bee-block-5 .bee-icon:not(.bee-icon-first) .bee-content,
+		.bee-row-4 .bee-col-1 .bee-block-1 .bee-icon:not(.bee-icon-first) .bee-content {
+			margin-left: 0
+		}
+
+		.bee-row-2 .bee-col-3 .bee-block-1 .bee-icon::not(.bee-icon-last) .bee-content {
+			margin-right: 0
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-2 {
+			color: #ab4adb;
+			direction: ltr;
+			font-family: "Roboto Slab", "Times New Roman", serif;
+			font-size: 18px;
+			font-weight: 400;
+			letter-spacing: 0;
+			line-height: 120%;
+			text-align: left
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-2 a {
+			color: #1e10e7
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-2 p:not(:last-child) {
+			margin-bottom: 26px
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-1 h1 {
+			color: #9b19db;
+			direction: ltr;
+			font-family: "Droid Serif", Georgia, Times, "Times New Roman", serif;
+			font-size: 100px;
+			font-weight: 400;
+			letter-spacing: -1px;
+			line-height: 100%;
+			text-align: left
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-3 a:hover {
+			background-color: #c5e7e9 !important;
+			border-bottom: 1px solid #343434 !important;
+			border-left: 1px solid #343434 !important;
+			border-right: 1px solid #343434 !important;
+			border-top: 1px solid #343434 !important;
+			color: #1e1e1e !important
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-3 a {
+			background-color: #fff9f1;
+			border-bottom: 1px solid #343434;
+			border-left: 1px solid #343434;
+			border-radius: 4px;
+			border-right: 1px solid #343434;
+			border-top: 1px solid #343434;
+			color: #db4b93;
+			direction: ltr;
+			font-family: Oswald, Arial, "Helvetica Neue", Helvetica, sans-serif;
+			font-size: 19px;
+			font-weight: 400;
+			letter-spacing: 0;
+			line-height: 200%;
+			padding: 5px 25px;
+			width: auto
+		}
+
+		.bee-row-4 .bee-col-1 .bee-block-1 .bee-icon-image {
+			padding: 5px 6px 5px 5px
+		}
+
+		.bee-row-4 .bee-col-1 .bee-block-1 .bee-icon::not(.bee-icon-last) .bee-content {
+			margin-right: 0
+		}
+
+		.bee-row-4 .bee-col-1 .bee-block-1 .bee-icon-label a {
+			color: #1e0e4b
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-5 .bee-icon::not(.bee-icon-last) .bee-content {
+			margin-right: 0
+		}
+
+		.bee-row-3 .bee-col-2 .bee-block-5 .bee-icon-label a {
+			color: #9b19db
+		}
+
+		.bee-row-2 .bee-col-1 .bee-block-1 li {
+			padding: 5px 25px 5px 5px
+		}
+
+		@media (max-width:768px) {
+			.bee-menu ul.with-bee-hamburger {
+				display: none;
+				padding: 5px 0;
+				position: relative;
+				top: -4px
+			}
+
+			.bee-menu ul.with-bee-hamburger li {
+				display: block;
+				text-align: center
+			}
+
+			.bee-menu ul.with-bee-hamburger li a {
+				text-decoration: none
+			}
+
+			.bee-menu ul.with-bee-hamburger span {
+				display: none
+			}
+
+			#bee-hamburger-menu-r1c0m0:checked~ul,
+			.bee-row-content:not(.no_stack) {
+				display: block
+			}
+
+			.bee-row-2 .bee-row-content {
+				padding: 0 15px !important
+			}
+
+			.bee-row-3 .bee-row-content {
+				padding: 15px !important
+			}
+
+			.bee-row-3 .bee-col-2 {
+				padding: 5px 0 !important
+			}
+
+			.bee-row-3 .bee-col-2 .bee-block-1 h1 {
+				font-size: 54px
+			}
+
+			.bee-row-2 .bee-col-1 .bee-block-1,
+			.bee-row-3 .bee-col-2 .bee-block-3,
+			.bee-row-3 .bee-col-2 .bee-block-4 {
+				padding: 10px !important
+			}
+
+			.bee-row-3 .bee-col-2 .bee-block-4 .bee-separator {
+				float: none !important;
+				margin: 0 auto !important
+			}
+
+			.bee-row-3 .bee-col-2 .bee-block-3 .bee-button-content {
+				text-align: center !important
+			}
+
+			.bee-row-2 .bee-col-1 .bee-block-1 .bee-hamburger-controls {
+				width: 36px;
+				height: 36px;
+				background-color: #fff9f1;
+				border-radius: 0
+			}
+
+			.bee-row-2 .bee-col-1 .bee-block-1 .bee-hamburger-controls span {
+				width: 18px;
+				height: 18px
+			}
+
+			.bee-row-2 .bee-col-1 .bee-block-1 .bee-hamburger-controls span.bee-hamburger-open {
+				background-image: url("data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9IjY0IiB2aWV3Qm94PSIwIDAgNjQgNjQiIHdpZHRoPSI2NCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSIjMzQzNDM0IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxyZWN0IGhlaWdodD0iMTIiIHJ4PSI2IiB3aWR0aD0iNjQiLz48cmVjdCBoZWlnaHQ9IjEyIiByeD0iNiIgd2lkdGg9IjY0IiB5PSI1MiIvPjxyZWN0IGhlaWdodD0iMTIiIHJ4PSI2IiB3aWR0aD0iNjQiIHk9IjI2Ii8+PC9nPjwvc3ZnPg==");
+				transform: translate(-50%, -50%) scaleY(1)
+			}
+
+			.bee-row-2 .bee-col-1 .bee-block-1 .bee-hamburger-controls span.bee-hamburger-close {
+				background-image: url("data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9IjY0IiB2aWV3Qm94PSIwIDAgNjQgNjQiIHdpZHRoPSI2NCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSIjMzQzNDM0IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxyZWN0IGhlaWdodD0iMTIiIHJ4PSI2IiB0cmFuc2Zvcm09Im1hdHJpeCgtLjcwNzEwNjc4IC0uNzA3MTA2NzggLjcwNzEwNjc4IC0uNzA3MTA2NzggMzEuOTkxMzc4IDc3LjIzNDAxOSkiIHdpZHRoPSI4MiIgeD0iLTkuMDA4NjIyIiB5PSIyNS45OTEzNzgiLz48cmVjdCBoZWlnaHQ9IjEyIiByeD0iNiIgdHJhbnNmb3JtPSJtYXRyaXgoLS43MDcxMDY3OCAuNzA3MTA2NzggLS43MDcxMDY3OCAtLjcwNzEwNjc4IDc3LjgxOTgwNiAzMi4yMzQwMTkpIiB3aWR0aD0iODIiIHg9Ii04Ljc2NTk4MSIgeT0iMjYuMjM0MDE5Ii8+PC9nPjwvc3ZnPg==");
+				transform: translate(-50%, -50%) scaleY(0)
+			}
+
+			.bee-row-2 .bee-col-1 .bee-block-1 ul.with-bee-hamburger {
+				background-color: #fff9f1
+			}
+
+			.bee-row-2 .bee-col-1 .bee-block-1 ul.with-bee-hamburger li,
+			.bee-row-2 .bee-col-1 .bee-block-1 ul.with-bee-hamburger li a {
+				color: #343434
+			}
+
+			#bee-hamburger-menu-r1c0m0:checked~.bee-hamburger-controls .bee-hamburger-open {
+				transform: translate(-50%, -50%) scaleY(0)
+			}
+
+			#bee-hamburger-menu-r1c0m0:checked~.bee-hamburger-controls .bee-hamburger-close {
+				transform: translate(-50%, -50%) scaleY(1)
+			}
+		}
+	</style>
+</head>
+
+<body>
+	<div class="bee-page-container">
+		<div class="bee-row bee-row-1">
+			<div class="bee-row-content">
+				<div class="bee-col bee-col-1 bee-col-w12"></div>
+			</div>
+		</div>
+		<div class="bee-row bee-row-2">
+			<div class="bee-row-content no_stack">
+				<div class="bee-col bee-col-1 bee-col-w4">
+					<div class="bee-block bee-block-1 bee-menu">
+						<nav class="bee-menu"><input class="bee-hamburger-trigger" id="bee-hamburger-menu-r1c0m0" type="checkbox" /><label class="bee-hamburger-controls" for="bee-hamburger-menu-r1c0m0"><span class="bee-hamburger-open"></span><span class="bee-hamburger-close"></span></label>
+							<ul class="bee-horizontal with-bee-hamburger">
+								<li><a href="www.example.com" target="_self" title="">Home</a></li>
+								<li><a href="www.example.com" target="_self" title="">Shop</a></li>
+								<li><a href="www.example.com" target="_self" title="">About</a></li>
+								<li><a href="www.example.com" target="_self" title="">Contact</a></li>
+							</ul>
+						</nav>
+					</div>
+				</div>
+				<div class="bee-col bee-col-2 bee-col-w4">
+					<div class="bee-block bee-block-1 bee-image"><img alt="Your Logo Placeholder" class="bee-center bee-fixedwidth" src="https://d1oco4z2z1fhwp.cloudfront.net/templates/default/9721/SummerBeauty_Logo-Dark.png" style="max-width:120px;" title="Your Logo Placeholder" /></div>
+				</div>
+				<div class="bee-col bee-col-3 bee-col-w4">
+					<div class="bee-block bee-block-1 bee-icons">
+						<div>
+							<div class="bee-icon bee-icon-last">
+								<div class="bee-content">
+									<div class="bee-icon-image"><img alt="www.example.com" height="32px" src="https://d1oco4z2z1fhwp.cloudfront.net/templates/default/9721/SummerBeauty_ShopIcon.png" width="auto" /></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="bee-row bee-row-3">
+			<div class="bee-row-content">
+				<div class="bee-col bee-col-1 bee-col-w6">
+					<div class="bee-block bee-block-1 bee-image"><img alt="Hero Photo" class="bee-center bee-autowidth" src="https://853fb3fd5f.imgdist.com/pub/bfra/s93v7cx1/i5c/av1/a0e/screenshot-1771100925707.png" style="max-width:630px;" title="Hero Photo" /></div>
+				</div>
+				<div class="bee-col bee-col-2 bee-col-w6">
+					<div class="bee-block bee-block-1 bee-heading">
+						<h1><span class="tinyMce-placeholder">THE <span style="color: #008bff;">PORE</span> <span style="color: #ff00dd;">ERASER</span></span> </h1>
+					</div>
+					<div class="bee-block bee-block-2 bee-paragraph">
+						<p><strong>                 get the glow you deserve ✨</strong></p>
+						<p><em><strong> Say goodbye to stubborn blackheads and hello to a flawless glow. This viral serum deep cleans your pores and smooths skin texture without the harsh price tag</strong></em></p>
+					</div>
+					<div class="bee-block bee-block-3 bee-button"><a class="bee-button-content" href="https://s.click.aliexpress.com/e/_c4UY2G0P" style="font-size: 19px; display: inline-block;" target="_blank"><span style="word-break: break-word; font-size: 19px; line-height: 200%; letter-spacing: normal;">SHOP NOW 50% OFF</span></a></div>
+					<div class="bee-block bee-block-4 bee-divider">
+						<div class="center bee-separator" style="border-top:1px solid #dddddd;width:100%;"></div>
+					</div>
+					<div class="bee-block bee-block-5 bee-icons">
+						<div>
+							<div class="bee-icon bee-icon-first">
+								<div class="bee-content">
+									<div class="bee-icon-image"><a href="https://s.click.aliexpress.com/e/_c4UY2G0P" target="_self"><img alt="" height="64px" src="https://853fb3fd5f.imgdist.com/pub/bfra/s93v7cx1/7wx/8sa/esp/WhatsApp%20Image%202026-02-15%20at%2016.09.36%20%283%29.jpeg" width="auto" /></a></div>
+								</div>
+							</div>
+							<div class="bee-icon">
+								<div class="bee-content">
+									<div class="bee-icon-image"><a href="https://s.click.aliexpress.com/e/_c4UY2G0P" target="_self"><img alt="" height="64px" src="https://853fb3fd5f.imgdist.com/pub/bfra/s93v7cx1/ld3/e0s/7yv/WhatsApp%20Image%202026-02-15%20at%2016.09.36.jpeg" width="auto" /></a></div>
+								</div>
+							</div>
+							<div class="bee-icon">
+								<div class="bee-content">
+									<div class="bee-icon-image"><a href="https://s.click.aliexpress.com/e/_c4UY2G0P" target="_self"><img alt="" height="64px" src="https://853fb3fd5f.imgdist.com/pub/bfra/s93v7cx1/tw3/a5n/z1o/WhatsApp%20Image%202026-02-15%20at%2016.09.36%20%282%29.jpeg" width="auto" /></a></div>
+								</div>
+							</div>
+							<div class="bee-icon bee-icon-last">
+								<div class="bee-content">
+									<div class="bee-icon-image"><a href="https://s.click.aliexpress.com/e/_c4UY2G0P" target="_self" title="https://s.click.aliexpress.com/e/_c4UY2G0P"><img alt="" height="64px" src="https://853fb3fd5f.imgdist.com/pub/bfra/s93v7cx1/0yg/6pk/0od/WhatsApp%20Image%202026-02-15%20at%2016.09.36%20%281%29.jpeg" width="auto" /></a></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="bee-row bee-row-4">
+			<div class="bee-row-content">
+				<div class="bee-col bee-col-1 bee-col-w12">
+					<div class="bee-block bee-block-1 bee-icons">
+						<div>
+							<div class="bee-icon bee-icon-last">
+								<div class="bee-content">
+									<div class="bee-icon-image"><a href="https://designedwithbeefree.com/" target="_blank" title="Designed with Beefree"><img alt="Beefree Logo" height="32px" src="https://d1oco4z2z1fhwp.cloudfront.net/assets/Beefree-logo.png" width="auto" /></a></div>
+									<div class="bee-icon-label bee-icon-label-right"><a href="https://designedwithbeefree.com/" target="_blank" title="Designed with Beefree">Designed with Beefree</a></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+
+</html>
